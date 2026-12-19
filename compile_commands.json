@@ -1,0 +1,7 @@
+[
+  {
+    "directory": "/proc/self/cwd",
+    "command": "clang -Xclang -load -Xclang ./loader_sys.so -c probe.c",
+    "file": "probe.c"
+  }
+]
